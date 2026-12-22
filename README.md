@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Game.png"><img src="https://raw.githubusercontent.com/engineeredbyahmed/engineeredbyahmed/main/Game.png" alt="Game of Life in Python" width="580"></a>
+</p>
+
 
 # Game of Life (Command-Line Python Game)
 
